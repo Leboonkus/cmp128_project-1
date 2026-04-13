@@ -1,0 +1,185 @@
+body{
+    background-color:rgb(192, 160, 112);
+    font-size: medium;
+    font-weight: 200;
+}
+
+.recipeBox{
+    background-color: blanchedalmond;
+    height: 760px;
+    border: dashed;
+    border-color: rgb(98, 84, 56);
+
+}
+
+.BIngredients{
+    border-color: black;
+    border:3px dotted;
+    height: 300px;
+    width: 300px;
+    background-color: rgb(255, 255, 254);
+    float:right ;
+    margin-top: 5%;
+    margin-right: 5%;
+    
+    
+}
+
+.BSteps{
+    float: right;
+    border: 3px dotted;
+    background-color: rgb(255, 255,254);
+    height: 300px;
+    width: 500px;
+    margin-top: 5%;
+    margin-right: 5%;
+   
+    
+}
+
+header{
+    text-align: center;
+}
+
+.Brownie{
+    height: 300px;
+    width: 300px;
+    margin-top: 5%;
+    margin-left: 5%;
+    transition: transform 0.2s ease;
+    
+}
+
+.Brownie:hover{
+    transform: scale(1.2);
+}
+
+.jusWords{
+    background-color: beige;
+    width: 200px;
+    height: 155px;
+    border: dotted;
+    padding: 1%;
+    float: none;
+    margin-top: 3%;
+    margin-left: 2%;
+}
+
+.BOLD{
+    font-weight: bold;
+}
+
+.disclaimer{
+    background-color: beige;
+    width: 200px;
+    height: 155px;
+    padding: 1%;
+    font-weight: bold;
+    border: dotted;
+    float: left;
+    margin-left: 20%;
+    margin-top: -12.59%;
+}
+
+h4{
+    color: red;
+}
+
+
+.links{
+    background-color: rgb(246, 244, 240);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin-bottom: 2%;
+    height: 20px;
+    
+}
+   
+
+.tiramisu{
+    height: 300px;
+    width: 300px;
+    margin-top: 5%;
+    margin-left: 5%;
+    transition: transform 0.6s ease-in-out;
+    border: 3px solid purple;
+}
+
+.tiramisu:hover{
+  transform: scale(1.2);
+  transform: rotate(360deg);
+}
+
+.TIngredients{
+    border:dotted;
+    width: 20%;
+    height: 300px;
+    background-color: antiquewhite;
+    float: right;
+    margin-top: 5%;
+    margin-right: 2%;
+    padding: 2px;
+
+}
+
+.TSteps{
+    border: dotted;
+    width: 45%;
+    height: 300px;
+    background-color:sandybrown ;
+    float: right;
+    margin-top: 5%;
+    margin-right: 5%;
+    padding: 1px;
+
+
+}
+
+.bTable{
+    background-color: rgb(250, 242, 226);
+    border-collapse: collapse;
+    border-color: black;
+    float: right;
+    margin-right: 15%;
+    margin-top: -15%;
+}
+
+th, td{
+    border: 2px solid black;
+}
+
+.fact{
+    background-color: aquamarine;
+    height: 100px;
+    width: 150px;
+    border: dotted darkcyan;
+    float:right;
+    margin-right: 2%;
+    padding: 5px;
+    margin-top: 1%;
+}
+
+.moreWords{
+    background-color: honeydew;
+    height: 100px;
+    width: 150px;
+    border: dotted red;
+    float:right;
+    padding: 5px;
+    margin-top: 1%; 
+}
+
+.otherBrownie{
+    height: 100px;
+    width: 100px;
+}
+
+.tTable{
+    background-color: rgb(250, 242, 226);
+    border-collapse: collapse;
+    border-color: black;
+    margin-left: 400px;
+}
+
+.button{
+    margin-left: 50%;
+}
